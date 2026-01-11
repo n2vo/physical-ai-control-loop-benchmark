@@ -42,8 +42,10 @@ def main(config_path: str) -> None:
 
     experiment_cfg = config["experiment"]
     experiment_name = experiment_cfg["name"]
-    iterations = experiment_cfg["iterations"]
-    deadline_ns = experiment_cfg["deadline_ns"]
+
+    iterations = config["iterations"]
+    deadline_ns = config["deadline_ns"]
+    inject_delay_ns = config.get("inject_delay_ns", 0)
 
     # Initialize simulator and control loop
     actuation_sim = ActuationSimulator()
@@ -51,6 +53,7 @@ def main(config_path: str) -> None:
         perception_fn=perception_stub,
         decision_fn=decision_stub,
         actuation_sim=actuation_sim,
+        inject_delay_ns=inject_delay_ns,
     )
 
     # Prepare results directory
