@@ -1,0 +1,20 @@
+experiment:
+  name: baseline
+  iterations: 1000
+  deadline_ns: 2000000   # 2 ms, externally imposed
+
+loop:
+  cadence:
+    enabled: false       # cadence control handled outside timing region
+
+perception:
+  type: stub
+  parameters: {}
+
+decision:
+  type: stub
+  parameters: {}
+
+actuation:
+  type: simulated
+
