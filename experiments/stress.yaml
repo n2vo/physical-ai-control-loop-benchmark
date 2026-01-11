@@ -1,7 +1,7 @@
 experiment:
   name: stress
-  iterations: 5000
-  deadline_ns: 2000000   # same deadline, higher iteration count
+iterations: 5000
+deadline_ns: 2000000   # same deadline, higher iteration count
 
 loop:
   cadence:
