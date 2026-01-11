@@ -136,6 +136,7 @@ celerybeat.pid
 
 # Environments
 .env
+.env.local
 .envrc
 .venv
 env/
@@ -143,6 +144,13 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+
+# Experiment outputs / results
+results/
+*.csv
+*.json
+*.npz
+*.parquet
 
 # Spyder project settings
 .spyderproject
@@ -205,3 +213,9 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
